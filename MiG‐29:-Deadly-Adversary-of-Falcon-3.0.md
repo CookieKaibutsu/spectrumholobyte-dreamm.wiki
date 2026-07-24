@@ -11,9 +11,9 @@ The following releases are supported:
 | Release |  Media | Notes |
 |     :---                |          :--- |    :--- |
 v1.01.1|Floppy Disk and CD| Velocity's Mile High Club 8 compilation includes this version on CD. Installer added.
-v1.02|Patched version. Supplied with Hornet: Naval Strike Fighter. Installer not added.
-v1.03|Patched version.
-v1.04|Patched version.
+v1.02||Patched version. Supplied with Hornet: Naval Strike Fighter. Installer not added.
+v1.03||Patched version.
+v1.04||Patched version.
 
 
 Patches and addons that are supported
