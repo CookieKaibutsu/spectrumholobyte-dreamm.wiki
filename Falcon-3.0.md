@@ -1,6 +1,7 @@
 Spectrum Holobyte released several updates and addons (and updates for the addons) for Falcon 3.0.
 
-The v3.05 and Gold releases are highly recommended, as the game is patched to the latest edition and all of the addons are included and also patched.
+The v3.05 is highly recommended, as the game is patched to the latest edition.  
+The Gold release is patched to the latest edition and all of the addons are included and also patched. However, the installer does not work yet, so instead of running the installer, it is necessary to drag the appropriate folder from an existing installation on another computer or virtual machine.
 
 
 The three addons supported are:  
