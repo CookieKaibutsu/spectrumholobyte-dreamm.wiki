@@ -4,14 +4,16 @@ The following two addons, also released for Falcon 3.0, are supported:
 Operation: Fighting Tiger  
 Hornet: Naval Strike Fighter
 
-The addons must be applied in the above order.
+However, the updaters do not work. To add them, an existing installation on hard disk would need to be used.
 
 The following releases are supported:
 
 | Release |  Media | Notes |
 |     :---                |          :--- |    :--- |
 v1.01.1|Floppy Disk and CD| Velocity's Mile High Club 8 compilation includes this version on CD. Installer added.
-v1.02||Patched version. Supplied with Hornet: Naval Strike Fighter. Installer not added.
+v1.01.1 with Fighting Tiger
+v1.02 with Hornet
+v1.02 with Fighting Tiger and Hornet
 v1.03||Patched version.
 v1.04||Patched version.
 
@@ -19,6 +21,5 @@ v1.04||Patched version.
 Patches and addons that are supported
 | Patch |   Notes |
 |     :---   |      :--- |
-Hornet: Naval Strike Fighter|Upgrades the game to v1.02. Installer not added.
 v1.03| Patch added.
 v1.04| Patch added.
